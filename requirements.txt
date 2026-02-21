@@ -1,0 +1,8 @@
+ollama
+faster-whisper
+pyautogui
+pynput
+sounddevice
+numpy
+Pillow
+pyyaml

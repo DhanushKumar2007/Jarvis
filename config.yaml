@@ -1,0 +1,18 @@
+voice:
+  model_path: "../models/voice/en_GB-alan-medium.onnx"
+  config_path: "../models/voice/en_GB-alan-medium.onnx.json"
+
+hotkey: "ctrl+alt+j"
+
+models:
+  brain: "llama3.2:3b"
+  vision: "qwen2.5vl:3b"
+  whisper: "base"
+
+audio:
+  record_duration: 5
+  sample_rate: 16000
+
+screenshot:
+  width: 1280
+  height: 720

@@ -1,0 +1,11 @@
+venv/
+backend/venv/
+models/
+__pycache__/
+*.pyc
+*.onnx
+*.wav
+*.pth
+node_modules/
+.env
+frontend/.next/
